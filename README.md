@@ -1,28 +1,40 @@
-🧾 SIK Kemasan
+# 🧾 SIK Kemasan
 
-Sistem manajemen penjualan, pembelian, dan stok bahan baku berbasis Laravel dengan autentikasi dan role-based access.
+Sistem manajemen **penjualan, pembelian, dan stok bahan baku** berbasis **Laravel** dengan autentikasi dan role-based access.
 
-🚀 Fitur Utama
+---
 
-1. Login & Logout dengan role: admin, manajer, penjualan, pembelian
-2. CRUD untuk Penjualan, Pembelian, dan Bahan Baku
-3. Dashboard dengan total penjualan, stok rendah, dan jatuh tempo terdekat
-4. Update stok otomatis saat ada transaksi jual/beli
+## 🚀 Fitur Utama
 
-🧭 Alur Pengguna
-Login → /login
-Dashboard → ringkasan data dan notifikasi stok
-Penjualan → tambah/edit/hapus penjualan (stok berkurang)
-Pembelian → tambah/edit/hapus pembelian (stok bertambah)
-Bahan Baku → kelola data dan stok bahan
+- Login & Logout dengan role: **admin**, **manajer**, **penjualan**, **pembelian**  
+- CRUD untuk **Penjualan**, **Pembelian**, dan **Bahan Baku**  
+- Dashboard berisi **total penjualan**, **stok rendah**, dan **jatuh tempo terdekat**  
+- **Update stok otomatis** saat ada transaksi jual/beli  
 
-💼 Alur Bisnis
-Penjualan mengurangi stok dan menambah pendapatan
-Pembelian menambah stok bahan
-Manajer/Admin memantau performa lewat dashboar
-Sistem menampilkan peringatan stok rendah (<100)
+---
 
-⚙️ Cara Menjalankan
+## 🧭 Alur Pengguna
+
+1. **Login** → `/login`  
+2. **Dashboard** → menampilkan ringkasan data & notifikasi stok  
+3. **Penjualan** → tambah/edit/hapus penjualan _(stok berkurang)_  
+4. **Pembelian** → tambah/edit/hapus pembelian _(stok bertambah)_  
+5. **Bahan Baku** → kelola data & stok bahan  
+
+---
+
+## 💼 Alur Bisnis
+
+- **Penjualan** → mengurangi stok & menambah pendapatan  
+- **Pembelian** → menambah stok bahan  
+- **Manajer/Admin** → memantau performa lewat dashboard  
+- Sistem menampilkan **peringatan stok rendah (< 100)**  
+
+---
+
+## ⚙️ Cara Menjalankan
+
+```bash
 git clone https://github.com/yourusername/sik_kemasan.git
 cd sik_kemasan
 composer install
@@ -30,11 +42,3 @@ cp .env.example .env
 php artisan key:generate
 php artisan migrate
 php artisan serve
-
-Buka di browser: http://localhost:8000/login
-
-🧩 Model Utama
-Penjualan :	Data transaksi penjualan
-Pembelian : Data transaksi pembelian
-Bahan : Data bahan baku dan stok
-User : Data pengguna & role
